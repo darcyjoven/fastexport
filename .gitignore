@@ -1,0 +1,7 @@
+internal/parse/gbq_test.go
+.lis
+lis.exe
+vendor
+export
+temp
+*.o

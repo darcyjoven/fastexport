@@ -1,0 +1,1 @@
+scp -r  ./* tiptop@192.168.1.19:/u1/topprod/topcust/cgo/code/export
